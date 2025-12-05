@@ -16,7 +16,7 @@ Multi-label Prediction: Shows top 3 categories with confidence scores
 
 32 News Categories: Comprehensive Reuters-style classification
 
-RESTful API: Clean Flask backend with JSON responses
+RESTful API: Clean Flask backend with JSON responses.
 
 🎨 Frontend & UX
 Modern Design: Beautiful gradient UI with smooth animations
@@ -99,3 +99,4 @@ Inference Speed	~100ms	Prediction time on CPU
 Model Size	~250MB	DistilBERT optimized size
 Categories	32	Reuters-style news categories
 Training Time	~10-15 min	On consumer hardware
+
