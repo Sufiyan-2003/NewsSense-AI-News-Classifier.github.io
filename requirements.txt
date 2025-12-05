@@ -1,0 +1,8 @@
+torch==2.0.1
+transformers==4.28.1
+flask==2.3.2
+numpy==1.24.3
+scikit-learn==1.2.2
+tqdm==4.65.0
+requests==2.31.0
+gunicorn==21.2.0
